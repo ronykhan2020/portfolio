@@ -1,0 +1,6 @@
+{
+  "name": "Mehedi Hasan Rony Portfolio",
+  "description": "An international professional developer portfolio for Mehedi Hasan Rony featuring Next.js, React, and an interactive Gemini AI recruiting assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
